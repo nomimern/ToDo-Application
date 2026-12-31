@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ToDO Application</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>ToDo List</h1>
+
+      <form>
+        <div class="field">
+          <label for="title">Task Title</label>
+          <input type="text" id="title" name="title" required />
+        </div>
+
+        <div class="field">
+          <label for="duedate">Due Date</label>
+          <input type="date" id="duedate" name="duedate" />
+        </div>
+
+        <div class="field">
+          <label for="priority">Priority</label>
+          <select name="priority" id="priority">
+            <option value="low">Low</option>
+            <option value="medium">Medium</option>
+            <option value="high">High</option>
+          </select>
+        </div>
+
+        <button type="submit">Add Task</button>
+      </form>
+    </main>
+  </body>
+</html>
